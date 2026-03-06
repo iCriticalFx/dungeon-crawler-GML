@@ -1,0 +1,3 @@
+
+
+global.dinheiro = 0;

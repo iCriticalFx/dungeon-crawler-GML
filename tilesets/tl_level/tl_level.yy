@@ -1,0 +1,47 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"tl_level",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":23,
+    "SerialiseWidth":17,
+    "TileCompressedData":[
+      -3,0,10,60,0,61,0,0,14,0,15,0,16,-7,0,14,69,0,70,0,0,23,0,23,0,23,0,23,0,59,-3,0,14,78,0,79,0,0,32,0,
+      32,0,32,0,32,0,68,-25,0,5,14,0,15,0,16,-12,0,7,41,0,41,0,41,0,41,-10,0,7,50,0,50,0,50,0,50,-274,0,
+    ],
+    "TileDataFormat":1,
+  },
+  "name":"tl_level",
+  "out_columns":13,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_tile",
+    "path":"sprites/spr_tile/spr_tile.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[
+    {"$GMTileAnimation":"","%Name":"lava_cima","frames":[23,24,25,25,],"name":"lava_cima","resourceType":"GMTileAnimation","resourceVersion":"2.0",},
+    {"$GMTileAnimation":"","%Name":"lava_baixo","frames":[32,33,34,34,],"name":"lava_baixo","resourceType":"GMTileAnimation","resourceVersion":"2.0",},
+    {"$GMTileAnimation":"","%Name":"água_cima","frames":[41,42,43,43,],"name":"água_cima","resourceType":"GMTileAnimation","resourceVersion":"2.0",},
+    {"$GMTileAnimation":"","%Name":"água_baixo","frames":[50,51,52,52,],"name":"água_baixo","resourceType":"GMTileAnimation","resourceVersion":"2.0",},
+  ],
+  "tileAnimationSpeed":10.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":162,
+}
